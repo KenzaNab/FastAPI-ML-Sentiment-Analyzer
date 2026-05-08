@@ -48,5 +48,4 @@ curl -X POST http://localhost:8000/api/sentiment/analyze \
 # { "sentiment": "positive", "confidence": 0.94, "scores": {...} }
 ```
 
-## License
-MIT — Kenza Nabaghi
+
